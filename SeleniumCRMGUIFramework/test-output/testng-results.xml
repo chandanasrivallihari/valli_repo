@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="3" ignored="3" total="12" passed="5" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-04T18:05:10 IST" name="Suite" finished-at="2026-12-04T18:07:41 IST" duration-ms="150747">
+    <groups>
+      <group name="Sanity">
+        <method signature="CreateOrgName.createOrgWithName()[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" name="createOrgWithName" class="com.crm.org.testng.CreateOrgName"/>
+        <method signature="CreateOrgwithIndustryAndType.createOrgWithIndustryAndType()[pri:0, instance:com.crm.org.testng.CreateOrgwithIndustryAndType@40005471]" name="createOrgWithIndustryAndType" class="com.crm.org.testng.CreateOrgwithIndustryAndType"/>
+        <method signature="CreateContactwithLastname.createContactWithName()[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" name="createContactWithName" class="com.crm.contact.testng.CreateContactwithLastname"/>
+        <method signature="CreateOrgWithPhoneNo.createOrgWithPhoneNo()[pri:0, instance:com.crm.org.testng.CreateOrgWithPhoneNo@5aebe890]" name="createOrgWithPhoneNo" class="com.crm.org.testng.CreateOrgWithPhoneNo"/>
+        <method signature="CreateContactWithOrg.createContactWithOrg()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" name="createContactWithOrg" class="com.crm.contact.testng.CreateContactWithOrg"/>
+        <method signature="CreateContactWithSupportDate.createContactWithSupportDate()[pri:0, instance:com.crm.contact.testng.CreateContactWithSupportDate@399c4be1]" name="createContactWithSupportDate" class="com.crm.contact.testng.CreateContactWithSupportDate"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="CreateOrgName.createOrgWithName()[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" name="createOrgWithName" class="com.crm.org.testng.CreateOrgName"/>
+        <method signature="CreateOrgwithIndustryAndType.createOrgWithIndustryAndType()[pri:0, instance:com.crm.org.testng.CreateOrgwithIndustryAndType@40005471]" name="createOrgWithIndustryAndType" class="com.crm.org.testng.CreateOrgwithIndustryAndType"/>
+        <method signature="CreateContactwithLastname.createContactWithName()[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" name="createContactWithName" class="com.crm.contact.testng.CreateContactwithLastname"/>
+        <method signature="CreateOrgWithPhoneNo.createOrgWithPhoneNo()[pri:0, instance:com.crm.org.testng.CreateOrgWithPhoneNo@5aebe890]" name="createOrgWithPhoneNo" class="com.crm.org.testng.CreateOrgWithPhoneNo"/>
+        <method signature="CreateContactWithOrg.createContactWithOrg()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" name="createContactWithOrg" class="com.crm.contact.testng.CreateContactWithOrg"/>
+        <method signature="CreateContactWithSupportDate.createContactWithSupportDate()[pri:0, instance:com.crm.contact.testng.CreateContactWithSupportDate@399c4be1]" name="createContactWithSupportDate" class="com.crm.contact.testng.CreateContactWithSupportDate"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="CreateOrgName.createOrgWithName()[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" name="createOrgWithName" class="com.crm.org.testng.CreateOrgName"/>
+        <method signature="CreateContactwithLastname.createContactWithName()[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" name="createContactWithName" class="com.crm.contact.testng.CreateContactwithLastname"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2026-12-04T18:05:10 IST" name="ChromeTests" finished-at="2026-12-04T18:06:28 IST" duration-ms="77957">
+      <class name="com.crm.org.testng.CreateOrgwithIndustryAndType">
+        <test-method is-config="true" signature="ConfigBC(java.lang.String)[pri:0, instance:com.crm.org.testng.CreateOrgwithIndustryAndType@40005471]" started-at="2026-12-04T18:05:46 IST" name="ConfigBC" finished-at="2026-12-04T18:05:50 IST" duration-ms="3387" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.org.testng.CreateOrgwithIndustryAndType@40005471]" started-at="2026-12-04T18:05:50 IST" name="ConfigBM" finished-at="2026-12-04T18:05:53 IST" duration-ms="3154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="createOrgWithIndustryAndType()[pri:0, instance:com.crm.org.testng.CreateOrgwithIndustryAndType@40005471]" started-at="2026-12-04T18:05:53 IST" name="createOrgWithIndustryAndType" finished-at="2026-12-04T18:06:23 IST" duration-ms="30106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrgWithIndustryAndType -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.org.testng.CreateOrgwithIndustryAndType@40005471]" started-at="2026-12-04T18:06:23 IST" name="ConfigAM" finished-at="2026-12-04T18:06:23 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.org.testng.CreateOrgwithIndustryAndType@40005471]" started-at="2026-12-04T18:06:23 IST" name="ConfigAC" finished-at="2026-12-04T18:06:28 IST" duration-ms="4882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.crm.org.testng.CreateOrgwithIndustryAndType -->
+      <class name="com.crm.org.testng.CreateOrgName">
+        <test-method is-config="true" signature="ConfigBC(java.lang.String)[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" started-at="2026-12-04T18:05:10 IST" name="ConfigBC" finished-at="2026-12-04T18:05:20 IST" duration-ms="10352" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" started-at="2026-12-04T18:05:20 IST" name="ConfigBM" finished-at="2026-12-04T18:05:23 IST" duration-ms="2904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="createOrgWithName()[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" started-at="2026-12-04T18:05:23 IST" name="createOrgWithName" finished-at="2026-12-04T18:05:44 IST" duration-ms="20576" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrgWithName -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" started-at="2026-12-04T18:05:44 IST" name="ConfigAM" finished-at="2026-12-04T18:05:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.org.testng.CreateOrgName@4b2bac3f]" started-at="2026-12-04T18:05:44 IST" name="ConfigAC" finished-at="2026-12-04T18:05:46 IST" duration-ms="2479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.crm.org.testng.CreateOrgName -->
+    </test> <!-- ChromeTests -->
+    <test started-at="2026-12-04T18:05:10 IST" name="FirefoxTests" finished-at="2026-12-04T18:06:39 IST" duration-ms="88984">
+      <class name="com.crm.contact.testng.CreateContactwithLastname">
+        <test-method is-config="true" signature="ConfigBC(java.lang.String)[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" started-at="2026-12-04T18:06:20 IST" name="ConfigBC" finished-at="2026-12-04T18:06:26 IST" duration-ms="5834" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" started-at="2026-12-04T18:06:26 IST" name="ConfigBM" finished-at="2026-12-04T18:06:33 IST" duration-ms="7150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="createContactWithName()[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" started-at="2026-12-04T18:06:33 IST" name="createContactWithName" finished-at="2026-12-04T18:06:38 IST" duration-ms="4650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactWithName -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" started-at="2026-12-04T18:06:38 IST" name="ConfigAM" finished-at="2026-12-04T18:06:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.contact.testng.CreateContactwithLastname@65d09a04]" started-at="2026-12-04T18:06:38 IST" name="ConfigAC" finished-at="2026-12-04T18:06:39 IST" duration-ms="1104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.crm.contact.testng.CreateContactwithLastname -->
+      <class name="com.crm.org.testng.CreateOrgWithPhoneNo">
+        <test-method is-config="true" signature="ConfigBC(java.lang.String)[pri:0, instance:com.crm.org.testng.CreateOrgWithPhoneNo@5aebe890]" started-at="2026-12-04T18:05:10 IST" name="ConfigBC" finished-at="2026-12-04T18:05:29 IST" duration-ms="19405" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.org.testng.CreateOrgWithPhoneNo@5aebe890]" started-at="2026-12-04T18:05:29 IST" name="ConfigBM" finished-at="2026-12-04T18:05:55 IST" duration-ms="25082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="createOrgWithPhoneNo()[pri:0, instance:com.crm.org.testng.CreateOrgWithPhoneNo@5aebe890]" started-at="2026-12-04T18:05:55 IST" name="createOrgWithPhoneNo" finished-at="2026-12-04T18:06:17 IST" duration-ms="22788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrgWithPhoneNo -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.org.testng.CreateOrgWithPhoneNo@5aebe890]" started-at="2026-12-04T18:06:17 IST" name="ConfigAM" finished-at="2026-12-04T18:06:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.org.testng.CreateOrgWithPhoneNo@5aebe890]" started-at="2026-12-04T18:06:17 IST" name="ConfigAC" finished-at="2026-12-04T18:06:20 IST" duration-ms="2908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.crm.org.testng.CreateOrgWithPhoneNo -->
+    </test> <!-- FirefoxTests -->
+    <test started-at="2026-12-04T18:05:10 IST" name="EdgeTests" finished-at="2026-12-04T18:07:41 IST" duration-ms="150747">
+      <class name="com.crm.contact.testng.CreateContactWithSupportDate">
+        <test-method is-config="true" signature="ConfigBC(java.lang.String)[pri:0, instance:com.crm.contact.testng.CreateContactWithSupportDate@399c4be1]" started-at="2026-12-04T18:07:29 IST" name="ConfigBC" finished-at="2026-12-04T18:07:31 IST" duration-ms="1440" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.contact.testng.CreateContactWithSupportDate@399c4be1]" started-at="2026-12-04T18:07:31 IST" name="ConfigBM" finished-at="2026-12-04T18:07:32 IST" duration-ms="1473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="createContactWithSupportDate()[pri:0, instance:com.crm.contact.testng.CreateContactWithSupportDate@399c4be1]" started-at="2026-12-04T18:07:32 IST" name="createContactWithSupportDate" finished-at="2026-12-04T18:07:40 IST" duration-ms="8224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactWithSupportDate -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.contact.testng.CreateContactWithSupportDate@399c4be1]" started-at="2026-12-04T18:07:40 IST" name="ConfigAM" finished-at="2026-12-04T18:07:40 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.contact.testng.CreateContactWithSupportDate@399c4be1]" started-at="2026-12-04T18:07:40 IST" name="ConfigAC" finished-at="2026-12-04T18:07:41 IST" duration-ms="421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+      </class> <!-- com.crm.contact.testng.CreateContactWithSupportDate -->
+      <class name="com.crm.contact.testng.CreateContactWithOrg">
+        <test-method is-config="true" signature="ConfigBS()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:05:10 IST" name="ConfigBS" finished-at="2026-12-04T18:05:10 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBS -->
+        <test-method is-config="true" signature="ConfigBC(java.lang.String)[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:05:10 IST" name="ConfigBC" finished-at="2026-12-04T18:05:20 IST" duration-ms="10376" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBC -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:05:20 IST" name="ConfigBM" finished-at="2026-12-04T18:05:24 IST" duration-ms="3740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method retried="true" signature="createContactWithOrg()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:05:24 IST" name="createContactWithOrg" finished-at="2026-12-04T18:06:02 IST" duration-ms="37787" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='valli']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='valli'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='valli']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='valli'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
+at com.crm.contact.testng.CreateContactWithOrg.createContactWithOrg(CreateContactWithOrg.java:40)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactWithOrg -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:06:02 IST" name="ConfigAM" finished-at="2026-12-04T18:06:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:06:02 IST" name="ConfigBM" finished-at="2026-12-04T18:06:23 IST" duration-ms="20984" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"*[name='user_name']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=user_name, using=name}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name='user_name']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=user_name, using=name}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy19.sendKeys(Unknown Source)
+at com.comcast.crm.objectRepositoryUtility.LoginPage.LoginApp(LoginPage.java:46)
+at com.comcast.crm.BaseUtility.ParameterExecution.ConfigBM(ParameterExecution.java:77)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method retried="true" signature="createContactWithOrg()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:06:23 IST" name="createContactWithOrg" finished-at="2026-12-04T18:06:49 IST" duration-ms="25598" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='valli']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='valli'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='valli']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='valli'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
+at com.crm.contact.testng.CreateContactWithOrg.createContactWithOrg(CreateContactWithOrg.java:40)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactWithOrg -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:06:49 IST" name="ConfigAM" finished-at="2026-12-04T18:06:49 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:06:49 IST" name="ConfigBM" finished-at="2026-12-04T18:06:49 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method retried="true" signature="createContactWithOrg()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:06:49 IST" name="createContactWithOrg" finished-at="2026-12-04T18:07:09 IST" duration-ms="20142" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Contacts']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='Contacts'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Contacts']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='Contacts'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy19.click(Unknown Source)
+at com.comcast.crm.objectRepositoryUtility.HomePage.Contactclick(HomePage.java:42)
+at com.crm.contact.testng.CreateContactWithOrg.createContactWithOrg(CreateContactWithOrg.java:35)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactWithOrg -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:07:09 IST" name="ConfigAM" finished-at="2026-12-04T18:07:09 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigBM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:07:09 IST" name="ConfigBM" finished-at="2026-12-04T18:07:09 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigBM -->
+        <test-method signature="createContactWithOrg()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:07:09 IST" name="createContactWithOrg" finished-at="2026-12-04T18:07:29 IST" duration-ms="20220" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Contacts']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='Contacts'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[text()='Contacts']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [a7f01a38bf859239512b1f884cb76581, findElement {value=//a[text()='Contacts'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 12920, ms:edgeOptions: {debuggerAddress: localhost:51737}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\lenovo\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51737/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a7f01a38bf859239512b1f884cb76581
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:653)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy19.click(Unknown Source)
+at com.comcast.crm.objectRepositoryUtility.HomePage.Contactclick(HomePage.java:42)
+at com.crm.contact.testng.CreateContactWithOrg.createContactWithOrg(CreateContactWithOrg.java:35)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactWithOrg -->
+        <test-method is-config="true" signature="ConfigAM()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:07:29 IST" name="ConfigAM" finished-at="2026-12-04T18:07:29 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAM -->
+        <test-method is-config="true" signature="ConfigAC()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:07:29 IST" name="ConfigAC" finished-at="2026-12-04T18:07:29 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAC -->
+        <test-method is-config="true" signature="ConfigAS()[pri:0, instance:com.crm.contact.testng.CreateContactWithOrg@45b4c3a9]" started-at="2026-12-04T18:07:41 IST" name="ConfigAS" finished-at="2026-12-04T18:07:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigAS -->
+      </class> <!-- com.crm.contact.testng.CreateContactWithOrg -->
+    </test> <!-- EdgeTests -->
+  </suite> <!-- Suite -->
+</testng-results>
