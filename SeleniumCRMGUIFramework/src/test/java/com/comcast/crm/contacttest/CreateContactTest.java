@@ -41,6 +41,9 @@ public class CreateContactTest {
 		ExcelUtility elib = new ExcelUtility();
 		JavaUtility jlib = new JavaUtility();
 		WebDriverUtility wlib = new WebDriverUtility();
+		String  b = System.getProperty("browser");
+		System.out.println(b);
+		String env =  System.getProperty("env","qa");
 		
 		String Browser = flib.getDataFromPropertiesfile("browser");
 		String URL = flib.getDataFromPropertiesfile("url");
